@@ -1,0 +1,36 @@
+{
+  "name": "ai-browser-agent",
+  "version": "1.0.0",
+  "description": "AI Browser Agent with Z.AI Claude integration",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.71.2",
+    "dotenv": "^17.2.3",
+    "playwright": "^1.57.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "ai",
+    "browser",
+    "automation",
+    "claude",
+    "anthropic",
+    "z.ai"
+  ],
+  "author": "",
+  "license": "MIT"
+}
